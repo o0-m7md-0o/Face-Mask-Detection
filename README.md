@@ -3,6 +3,9 @@
 ## Overview
 This project detects whether a person is wearing a face mask using Deep Learning and Computer Vision techniques.
 
+## Note
+The trained model file was not uploaded because it exceeds GitHub upload size limits.
+
 ## Project Screenshots
 
 ![Screenshot 1](output.png)
